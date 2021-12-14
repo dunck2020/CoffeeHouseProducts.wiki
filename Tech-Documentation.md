@@ -33,6 +33,9 @@ The routing for the application begins at the index view, because there is a sha
 
 The endpoint/routing for each page uses the HTTP request from the view to the C# file that is the page controller.
 
+## React
+
+The comment section (not the comment edit) routing is completed using react components.  Much of the code can be found at the ReactJS ASP.Net Core MVC tutorial.  The tutorial uses hard coded data however.  This app uses the data from the attached SQL database.  Viewing the comment controller here 
 ## Deployment
 
 The project will be accessible over the internet. At this time the project has not been deployed. There are several options available for web hosting and deployment. Possibly in the near future The Book List will be deployed for everyone to use.
