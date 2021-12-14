@@ -2,9 +2,9 @@
 ## Installation
 ## Requirements
 To use this application and database, users will need:
-* ●	Access to an Internet connection
-* ●	An installation of Microsoft Visual Studio 2019
-* ●	A Microsoft account to log-in to Visual Studio and Github (optional)
+* Access to an Internet connection
+* An installation of Microsoft Visual Studio 2019
+* A Microsoft account to log-in to Visual Studio and Github (optional)
 ## Process
 
 To install the application, navigate to the code page page. Select the "Code" dropdown menu, and then select the "Download ZIP" button. 
