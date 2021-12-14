@@ -35,7 +35,8 @@ The endpoint/routing for each page uses the HTTP request from the view to the C#
 
 ## React
 
-The comment section (not the comment edit) routing is completed using react components.  Much of the code can be found at the ReactJS ASP.Net Core MVC tutorial.  The tutorial uses hard coded data however.  This app uses the data from the attached SQL database.  Viewing the comment controller here 
+The comment section (not the comment edit) user interface is react components.  Much of the code can be found at the ReactJS ASP.Net Core MVC tutorial.  The tutorial uses hard coded data however.  This app uses the data from the attached SQL database.  Viewing the comment controller [CommentController](https://github.com/dunck2020/CoffeeHouseProducts/blob/master/Controllers/CommentController.cs) illustrates how the data us passed from the components to the back end via the routing.  
+
 ## Deployment
 
 The project will be accessible over the internet. At this time the project has not been deployed. There are several options available for web hosting and deployment. Possibly in the near future The Book List will be deployed for everyone to use.
