@@ -1,7 +1,5 @@
 # User Documentation
 
-## Coffee House Application
-
 ## USERS GUIDE
 
 Contents
@@ -55,6 +53,3 @@ The Coffee House app is easy to utilize and very user friendly.
 
 ## COMPUTER REQUIREMENTS
 To use the coffee house app, a user must have an active internet connection.  The app is usable with all screens sizes, lap tops, smart phones and tablets.
-
-# Tech Docs
-
